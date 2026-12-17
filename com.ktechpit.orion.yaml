@@ -14,7 +14,7 @@ finish-args:
   - --filesystem=xdg-download
   - --filesystem=xdg-pictures
   - --filesystem=xdg-videos
-  - --own-name=org.mpris.MediaPlayer2.orion
+  - --env=SNAP_INSTANCE_NAME=com.ktechpit.orion
   - --talk-name=org.kde.StatusNotifierWatcher
 
 cleanup:
