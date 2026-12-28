@@ -14,7 +14,6 @@ finish-args:
   - --filesystem=xdg-download
   - --filesystem=xdg-pictures
   - --filesystem=xdg-videos
-  - --env=SNAP_INSTANCE_NAME=com.ktechpit.orion
   - --talk-name=org.kde.StatusNotifierWatcher
 
 cleanup:
@@ -41,5 +40,5 @@ modules:
       - install -Dm644 squashfs-root/usr/share/metainfo/com.ktechpit.orion.metainfo.xml ${FLATPAK_DEST}/share/metainfo/com.ktechpit.orion.metainfo.xml
     sources:
       - type: file
-        url: https://api.snapcraft.io/api/v1/snaps/download/mxJjEy7qHbIIUwLKrkjqbuLDSG1GcR5Y_118.snap
-        sha256: 480da092d59cdfef84052b3acb70188d64fcae44aabf316ff4095b93c23b4c03
+        url: https://api.snapcraft.io/api/v1/snaps/download/mxJjEy7qHbIIUwLKrkjqbuLDSG1GcR5Y_120.snap
+        sha256: b994994fb655ab8af39c9e0e387c437f4064bc1e45d839e4d08bd20605e13e8a
